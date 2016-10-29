@@ -2,7 +2,7 @@ Welcome to the CSSeniorCapstone wiki!
 
 **Week 5 Update:**
 
-[Blog Post Chongxian Chen](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Blog-Post-Chongxian-Chen,-Week-5)
+[Blog Post Chongxian Chen](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Blog-Post-Chongxian-Chen-Week-5)
 
 
 **Week 4 Update:**
