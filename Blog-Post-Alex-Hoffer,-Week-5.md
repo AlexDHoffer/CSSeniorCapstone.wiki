@@ -1,0 +1,1 @@
+This week we attended career fair and developed our project requirements document. Next week we will continue developing this document and will consult the client to get his approval.
