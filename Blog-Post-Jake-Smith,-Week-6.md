@@ -1,0 +1,1 @@
+We worked on our requirements document adding a Gantt chart and getting it approved by our client. We had some issues with the Gantt chart at first but got it working, next week we will be working on our technical reviews and getting a plan together to gather the project data.
