@@ -1,6 +1,6 @@
 Welcome to the CSSeniorCapstone wiki!
 
-**Week 6 Update:**
+**Week 7 Update:**
 
 [Blog Post Chongxian Chen](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Blog-Post-Chongxian-Chen,-Week-7)
 
