@@ -1,0 +1,1 @@
+This week we revised our requirement document. We elaborated more on the details and added a more detailed job specification to our gantt chart. We also decided what are roles would be for the tech review. We are researching Machine Learning Algorithms to use in our project right now trying to narrow down which ones to try.  
