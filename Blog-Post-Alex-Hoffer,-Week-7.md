@@ -1,0 +1,1 @@
+This week we revised our project requirements document and began working on our tech review document. Next week we will finish our tech review document.
