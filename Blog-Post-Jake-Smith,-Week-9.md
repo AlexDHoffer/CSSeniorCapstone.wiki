@@ -1,0 +1,1 @@
+This week we discussed how we were going to approach the design document as well as the progress report. We had difficulties figuring out the design document format, we also aren't sure how we will do the voice over for the final report. Next week we will finish our design document and start outlining our final report.
