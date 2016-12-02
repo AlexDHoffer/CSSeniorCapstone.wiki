@@ -1,6 +1,7 @@
 Welcome to the CSSeniorCapstone wiki!
 
 **Week 10 Update:**
+
 [Blog Post Alex Hoffer](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Week-10-Update,-Alex-Hoffer)
 
 **Week 9 Update:**
