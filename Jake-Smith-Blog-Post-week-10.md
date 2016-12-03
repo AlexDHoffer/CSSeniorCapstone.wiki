@@ -1,0 +1,1 @@
+This week we finished and submitted our design document. We are still waiting on a client signature so we can submit a final copy. I still need to get my UML diagram to work for the design document this next week as well as finish the term progress report. The final report will be translated into a power point that we will then voice over.
