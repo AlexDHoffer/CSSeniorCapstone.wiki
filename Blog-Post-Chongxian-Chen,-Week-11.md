@@ -1,0 +1,1 @@
+This week we finished our voice over presentation and summarized our term progress report. The recording and editing goes smoothly. We are looking forward to working on this project next term.
