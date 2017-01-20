@@ -1,6 +1,7 @@
 Welcome to the CSSeniorCapstone wiki!
 
 **Week 2, Winter Term Update:**
+
 [Blog Post AlexHoffer]()
 
 **Week 1, Winter Term Update:**
