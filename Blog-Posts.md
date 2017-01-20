@@ -1,0 +1,1 @@
+Fall term: https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Fall-Term-2017-Blog-Posts
