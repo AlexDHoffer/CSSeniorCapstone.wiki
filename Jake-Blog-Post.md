@@ -1,0 +1,1 @@
+This week I started collecting statistics for men's college basketball and also started working on a python script that will pull the rest of the data for me as it comes in over the next couple of months. This next week I will continue to work on the script and also start setting up the database for implementation.
