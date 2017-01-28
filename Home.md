@@ -1,5 +1,9 @@
 Welcome to the CSSeniorCapstone wiki!
 
+**Week 3, Winter Term Update:**
+
+[Blog Post Chongxian Chen](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Winter-Week-2-Update,-Chongxian-Chen)
+
 **Week 2, Winter Term Update:**
 
 [Blog Post Alex Hoffer](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Week-2-Winter-Term-Alex-Hoffer)
