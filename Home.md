@@ -1,5 +1,8 @@
 Welcome to the CSSeniorCapstone wiki!
 
+**Week 5, Winter Term Update:**
+[Blog Post Alex Hoffer]()
+
 **Week 4, Winter Term Update:**
 
 [Blog Post Jake Smith](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Blog-Post-Jake-Smith-Week-4)
