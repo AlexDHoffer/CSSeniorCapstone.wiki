@@ -4,6 +4,8 @@ Welcome to the CSSeniorCapstone wiki!
 
 [Blog Post Alex Hoffer](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Blog-Post-Alex-Hoffer,-Week-5-Winter-Term)
 
+[Blog Post Chongxian Chen](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Winter-Week-5-Blog-Post-Chongxian-Chen)
+
 **Week 4, Winter Term Update:**
 
 [Blog Post Jake Smith](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Blog-Post-Jake-Smith-Week-4)
