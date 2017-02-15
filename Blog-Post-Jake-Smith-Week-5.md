@@ -1,0 +1,1 @@
+This week we are working on our alpha release as well as getting the progress report done. Im still collecting game data as it comes in. Next we need to host the data on the website and create a bracket people can play with.
