@@ -1,0 +1,1 @@
+This week we worked on the progress report and I gathered this weeks stats. Next week we will hopefully be trying to put the python module together.
