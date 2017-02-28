@@ -1,0 +1,1 @@
+This week we continued to work on the machine learning code and also started to make changes to the website. The stats will be done by March 7th and the tourney begins the 14th so we will have a week to finalize the machine learning by then. Our onenote didn't go through so we had to re submit it.  
