@@ -1,0 +1,1 @@
+This week we are working on getting the python script integrated with our webpage and hopefully getting a meeting set up for next week.
