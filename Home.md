@@ -1,5 +1,9 @@
 Welcome to the CSSeniorCapstone wiki!
 
+**Week 1, Spring Term Update:**
+
+[Blog Post Alex Hoffer]()
+
 **Week 9, Winter Term Update:**
 
 [Blog Post Alex Hoffer](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Week-9-Winter-Term-Update,-Alex-Hoffer)
