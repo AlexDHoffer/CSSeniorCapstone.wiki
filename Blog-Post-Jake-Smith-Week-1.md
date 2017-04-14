@@ -1,0 +1,1 @@
+This week we decided what else to add to the module. I am going to add some color and graphics to make it look more appealing while its running the through the scripts. 
