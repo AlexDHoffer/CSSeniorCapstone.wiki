@@ -1,0 +1,3 @@
+In week 2 I updated the python script that allows users to choose different machine learning estimators. And I also wrote the corresponding php files to allow the users to choose them on the websites.
+
+The five estimators the users are allowed to choose from is linear regression, SVM RBF, SVM Linear, SVM Poly, SVM Sigmoid. Although I change the starting year to 2015 in the script, SVM still takes too much time to fit the model. So it is probably not practical for the users to generate them on the server. In the future, I will consider using model persistency technique but that won't allow the users to choose different stats since that will be too many model files(Thousands).
