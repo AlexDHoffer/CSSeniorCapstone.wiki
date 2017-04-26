@@ -1,0 +1,1 @@
+This week we finalized the poster. Next week we will be preparing for the EXPO presentation and wrap up the project code.
