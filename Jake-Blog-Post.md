@@ -1,0 +1,1 @@
+This week we attended class. Alex went to Dr. Hsu's office to talk to him about signing off on our posters. We also pushed our code to the Github repo. Our poster is due May 1.
