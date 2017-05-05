@@ -1,8 +1,14 @@
 Welcome to the CSSeniorCapstone wiki!
 
+**Week 5, Spring Term Update:**
+
+[Blog Post Chongxian Chen](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Spring-Term-Week-5-Chongxian-Chen)
+
 **Week 4, Spring Term Update:**
 
 [Blog Post Alex Hoffer](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Week-4,-Spring-Term-Update)
+
+[Blog Post Chongxian Chen](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Spring-Term-Week-4-Chongxian-Chen)
 
 **Week 3, Spring Term Update:**
 
