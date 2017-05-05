@@ -1,0 +1,1 @@
+This week we don't have much to do on the project itself. We did do an interview with another team and write the WIRED assignment. 
