@@ -1,0 +1,1 @@
+This week I updated the algorithm and allow users to use Naive Bayes Classifiers. Naive Bayes is the fastest algorithm so far. 
