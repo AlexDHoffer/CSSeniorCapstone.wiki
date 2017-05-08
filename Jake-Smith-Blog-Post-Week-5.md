@@ -1,0 +1,1 @@
+This week I interviewed Padraig Gillen for the WIRED assignment. We are preparing for Expo.
