@@ -1,0 +1,1 @@
+This week we got our spring term progress report ready. Expo is next week and we're preparing.
