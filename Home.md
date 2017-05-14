@@ -4,6 +4,8 @@ Welcome to the CSSeniorCapstone wiki!
 
 [Blog Post Chongxian Chen](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Spring-Term-Week-6-Chongxian-Chen)
 
+[Blog Post Jake Smith](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Jakey-Smith-Blog-Post)
+
 **Week 5, Spring Term Update:**
 
 [Blog Post Chongxian Chen](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Spring-Term-Week-5-Chongxian-Chen)
