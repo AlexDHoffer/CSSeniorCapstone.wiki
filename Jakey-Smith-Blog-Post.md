@@ -1,1 +1,1 @@
-This week we are preparing for our midterm report and the EXPO next week.
+This week we are preparing for our final progress report and the EXPO next week.
