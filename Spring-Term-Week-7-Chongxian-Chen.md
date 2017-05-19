@@ -1,1 +1,1 @@
-We finished presenting our EXPO this week!
+We finished presenting our project in EXPO this week!
