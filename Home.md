@@ -1,4 +1,6 @@
-Welcome to the CSSeniorCapstone wiki!
+**Post-Expo Summaries**
+
+[Alex Hoffer](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Alex-Hoffer's-Post-Expo-Summary)
 
 **Week 7, Spring Term Update:**
 
