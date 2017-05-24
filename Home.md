@@ -4,6 +4,8 @@
 
 [Jake Smith](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Post-Expo-Blog-Post)
 
+[Chongxian Chen](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Chongxian's-Post-Expo-Summary)
+
 **Week 7, Spring Term Update:**
 
 [Blog Post Chongxian Chen](https://github.com/AlexDHoffer/CSSeniorCapstone/wiki/Spring-Term-Week-7-Chongxian-Chen)
